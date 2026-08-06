@@ -1,0 +1,190 @@
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+
+/* Large Tablets and smaller desktops (max-width: 1200px) */
+@media (max-width: 1200px) {
+    html {
+        font-size: 95%;
+    }
+    
+    .hero {
+        padding-top: 100px;
+    }
+    
+    .hero-content h1 {
+        font-size: 4rem;
+    }
+    
+    .timeline::after {
+        left: 31px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+    
+    .timeline-item.left,
+    .timeline-item.right {
+        left: 0;
+    }
+    
+    .timeline-item.left::after,
+    .timeline-item.right::after {
+        left: 21px;
+    }
+}
+
+/* Tablets (max-width: 991px) */
+@media (max-width: 991px) {
+    .header {
+        padding: 15px 5%;
+    }
+    
+    section {
+        padding: 80px 5%;
+    }
+    
+    .menu-icon {
+        display: block;
+        z-index: 101;
+    }
+    
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 300px;
+        height: 100vh;
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(10px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s ease;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+    
+    .navbar.active {
+        left: 0;
+    }
+    
+    .navbar a {
+        display: block;
+        font-size: 1.5rem;
+        margin: 20px 0;
+    }
+    
+    .hero {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        gap: 50px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+    }
+    
+    .hero-btns {
+        justify-content: center;
+    }
+    
+    .social-icons {
+        justify-content: center;
+        display: flex;
+    }
+    
+    .hero-img .img-box {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+/* Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+    html {
+        font-size: 90%;
+    }
+    
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    
+    .heading {
+        font-size: 2.5rem;
+    }
+    
+    .about-content h3 {
+        font-size: 1.5rem;
+    }
+    
+    .stats-container {
+        gap: 15px;
+    }
+    
+    .stat-box {
+        min-width: 150px;
+        padding: 20px;
+    }
+    
+    .portfolio-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-btn {
+        margin-bottom: 10px;
+    }
+    
+    .cursor-dot, .cursor-outline {
+        display: none; /* Hide custom cursor on mobile to prevent touch issues */
+    }
+    
+    body {
+        cursor: auto;
+    }
+    
+    .btn, a, button {
+        cursor: pointer;
+    }
+    
+    .input-group {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+/* Small Mobile (max-width: 450px) */
+@media (max-width: 450px) {
+    html {
+        font-size: 85%;
+    }
+    
+    .hero-img .img-box {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .testimonial-card {
+        padding: 30px 15px;
+    }
+    
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
